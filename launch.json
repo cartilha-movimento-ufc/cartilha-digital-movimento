@@ -1,0 +1,23 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "Abrir no Chrome",
+            "file": "c:\\Users\\rebec\\OneDrive\\Desktop (1)\\Cartilha Digital Movimento\\index.html"
+        },
+        {
+            "type": "msedge",
+            "request": "launch",
+            "name": "Abrir no Edge",
+            "file": "c:\\Users\\rebec\\OneDrive\\Desktop (1)\\Cartilha Digital Movimento\\index.html"
+        },
+        {
+            "type": "firefox",
+            "request": "launch",
+            "name": "Abrir no Firefox",
+            "file": "c:\\Users\\rebec\\OneDrive\\Desktop (1)\\Cartilha Digital Movimento\\index.html"
+        }
+    ]
+}
